@@ -1,1 +1,1 @@
-Welcome to the jSeparadorLibro wiki!
+Esto es un proyecto para contribuir a la creación de libros virtuales. 
